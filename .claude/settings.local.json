@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node -e \"try { require\\('d:/Ӣ����д��ϰ/js/words.js'\\); console.log\\('words.js OK'\\); } catch\\(e\\) { console.log\\('words.js ERROR:', e.message\\); }\")",
+      "PowerShell(node -e \"try { eval\\(require\\('fs'\\).readFileSync\\('d:/Ӣ����д��ϰ/js/app.js','utf8'\\)\\); console.log\\('app.js OK'\\); } catch\\(e\\) { console.log\\('app.js ERROR:', e.message\\); }\")",
+      "PowerShell(Get-ChildItem \"d:\\\\学英语\" -Recurse -Directory | Select-Object FullName; Get-ChildItem \"d:\\\\学英语\" -Recurse -File | Where-Object { $_.Extension -match '\\\\.\\(jpg|jpeg|png|pdf|txt|doc|docx\\)$' } | Select-Object FullName, @{N='Size\\(KB\\)';E={[math]::Round\\($_.Length/1KB,1\\)}})",
+      "PowerShell(node -e \"const d=require\\('d:/Ӣ����д��ϰ/js/words.js'\\); for\\(const[k,g] of Object.entries\\(d.junior.grades\\)\\){let c=0;if\\(g.units\\)g.units.forEach\\(u=>c+=u.words.length\\);console.log\\(k,':',c,'words /',g.units?.length||0,'units'\\)}; for\\(const[k,g] of Object.entries\\(d.senior.grades\\)\\){let c=0;if\\(g.units\\)g.units.forEach\\(u=>c+=u.words.length\\);console.log\\(k,':',c,'words /',g.units?.length||0,'units'\\)}\" 2>&1)",
+      "PowerShell(Copy-Item \"d:\\\\Ӣ����д��ϰ\\\\js\\\\words.js\" \"d:\\\\ѧӢ��\\\\js\\\\words.js\" -Force)",
+      "PowerShell(\\(Get-Content d:\\\\英语听写练习\\\\js\\\\app.js\\).Length)",
+      "PowerShell(\\(Get-Content d:\\\\英语听写练习\\\\css\\\\style.css\\).Length)",
+      "PowerShell(python d:\\\\Ӣ����д��ϰ\\\\check_examples.py)"
+    ]
+  }
+}

@@ -1,0 +1,488 @@
+=== Table 1: 51 rows ===
+单词/短语 | 音标 | 词性 | 中文释义 | 页码
+fox | /fɒks/ | n. | 狐狸 | p.2
+giraffe | /dʒə'raːf/ | n. | 长颈鹿 | p.2
+eagle | /'iːɡl/ | n. | 雕；鹰 | p.2
+wolf | /wʊlf/ | n. | 狼 (pl. wolves /wʊlvz/) | p.2
+penguin | /'peŋɡwɪn/ | n. | 企鹅 | p.2
+care | /keə(r)/ | n. | 照顾；护理 | p.2
+ |  | v. | 关心；在乎 | 
+take care of |  |  | 照顾；处理 | p.2
+sandwich | /'sænwɪtʃ; 'sænwɪdʒ/ | n. | 三明治 | p.3
+snake | /sneɪk/ | n. | 蛇 | p.5
+scary | /'skeəri/ | adj. | 吓人的；恐怖的 | p.5
+neck | /nek/ | n. | 脖子 | p.5
+guess | /ɡes/ | v. | 猜测；估计 | p.5
+shark | /ʃɑːk/ | n. | 鲨鱼 | p.5
+whale | /weɪl/ | n. | 鲸 | p.5
+huge | /hjuːdʒ/ | adj. | 巨大的；极多的 | p.5
+dangerous | /'deɪndʒərəs/ | adj. | 危险的；有危害的 | p.5
+save | /seɪv/ | v. | 救；储蓄；保存 | p.6
+luck | /lʌk/ | n. | 幸运；运气 | p.6
+Thai | /taɪ/ | adj. | 泰国的；泰国人的 | p.6
+ |  | n. | 泰国人；泰语 | 
+trunk | /trʌŋk/ | n. | 象鼻 | p.6
+pick | /pɪk/ | v. | 捡；摘 | p.6
+pick up |  |  | 拿起；举起；接载 | p.6
+carry | /'kæri/ | v. | 拿；提 | p.6
+playful | /'pleɪfl/ | adj. | 爱嬉戏的；爱玩的 | p.6
+swimmer | /'swɪmə(r)/ | n. | 游泳者 | p.6
+one another |  |  | 互相 | p.6
+look after |  |  | 照顾 | p.6
+culture | /'kʌltʃə(r)/ | n. | 文化；文明 | p.6
+however | /haʊ'evə(r)/ | adv. | 然而；不过 | p.6
+danger | /'deɪndʒə(r)/ | n. | 危险 | p.6
+in danger |  |  | 处于危险之中 | p.6
+forest | /'fɒrɪst/ | n. | 森林 | p.6
+cut down |  |  | 砍伐；减少 | p.6
+too many |  |  | 太多 | p.6
+kill | /kɪl/ | v. | 杀死；弄死 | p.6
+ivory | /'aɪvəri/ | n. | 象牙 | p.6
+made of |  |  | 由……制成的 | p.6
+friendly | /'frendli/ | adj. | 友好的 | p.7
+quite | /kwaɪt/ | adv. | 相当；完全 | p.7
+quite a |  |  | 相当；非常 | p.7
+not ... at all |  |  | 一点也不；完全不 | p.7
+fur | /fɜː(r)/ | n. | （动物浓厚的）软毛 | p.7
+blind | /blaɪnd/ | adj. | 瞎的；失明的 | p.7
+hearing | /'hɪərɪŋ/ | n. | 听力；听觉 | p.7
+Antarctica | /æn'tɑːktɪkə/ |  | 南极洲 | p.3
+Africa | /'æfrɪkə/ |  | 非洲 | p.5
+Malee | /maː'liː/ |  | 马莉 | p.6
+Thailand | /'taɪlænd/ |  | 泰国 | p.6
+
+=== Table 2: 65 rows ===
+单词/短语 | 音标 | 词性 | 中文释义 | 页码
+rule | /ruːl/ | n. | 规则；规章 | p.9
+order | /'ɔːdə(r)/ | n. | 秩序；命令 | p.9
+ |  | v. | 点菜；命令 | 
+follow | /'fɒləʊ/ | v. | 遵循；跟随 | p.10
+late for |  |  | 迟到 | p.10
+arrive | /ə'raɪv/ | v. | 到达 | p.10
+on time |  |  | 准时 | p.10
+hallway | /'hɔːlweɪ/ | n. | 走廊 | p.10
+uniform | /'juːnɪfɔːm/ | n. | 校服；制服 | p.10
+litter | /'lɪtə(r)/ | v. | 乱扔 | p.10
+ |  | n. | 垃圾 | 
+polite | /pə'laɪt/ | adj. | 有礼貌的 | p.10
+treat | /triːt/ | v. | 对待；招待；治疗 | p.10
+ |  | n. | 款待 | 
+respect | /rɪ'spekt/ | n. & v. | 尊敬 | p.10
+if | /ɪf/ | conj. | 如果 | p.10
+jacket | /'dʒækɪt/ | n. | 夹克衫；短上衣 | p.10
+have to |  |  | 不得不 | p.10
+everything | /'evriθɪŋ/ | pron. | 每件事；一切 | p.11
+lend | /lend/ | v. | 借给；借出 | p.11
+sweet | /swiːt/ | n. | 糖果 | p.11
+ |  | adj. | 甜的 | 
+snack | /snæk/ | n. | 点心；小吃 | p.11
+of course | /kɔːs/ |  | 当然 | p.11
+mobile | /'məʊbaɪl/ | adj. | 可移动的 | p.11
+mobile phone |  |  | 手机 | p.11
+turn off |  |  | 关掉（水、电或煤气） | p.11
+queue | /kjuː/ | n. | 队 | p.13
+jump the queue |  |  | 插队 | p.13
+feed | /fiːd/ | v. | 喂养；饲养 | p.13
+leave | /liːv/ | v. | 离开；留下 | p.13
+absent | /'æbsənt/ | adj. | 缺席的；不在的 | p.13
+absent from |  |  | 缺席；不在 | p.13
+shh | /ʃ/ (= sh) | interj. | 嘘（用以让别人安静下来） | p.13
+quietly | /'kwaɪətli/ | adv. | 轻声地；安静地 | p.13
+put on |  |  | 戴上；穿上；增加 | p.13
+belt | /belt/ | n. | 安全带；腰带；皮带 | p.13
+noise | /nɔɪz/ | n. | 声音；噪声 | p.13
+unhappy | /ʌn'hæpi/ | adj. | 不快乐的 | p.14
+Dr |  |  | (= doctor) 博士；医生 | p.14
+make sb's/the bed |  |  | 整理床铺；铺床 | p.14
+either | /'aɪðə(r); 'iːðə(r)/ | adv. | 也（用于否定词组后） | p.14
+practise | /'præktɪs/ | v. | 训练；练习 | p.14
+hang | /hæŋ/ | v. | 悬挂 | p.14
+hang out |  |  | 闲逛；常去某处 | p.14
+weekday | /'wiːkdeɪ/ | n. | 工作日（星期一至星期五的任何一天） | p.14
+awful | /'ɔːfl/ | adj. | 糟糕的；讨厌的 | p.14
+become | /bɪ'kʌm/ | v. | 变成；成为 | p.14
+better | /'betə(r)/ | adj. | 较好的 | p.14
+ |  | adv. | 较好地 | 
+person | /'pɜːsn/ | n. | 人 | p.14
+focus | /'fəʊkəs/ | v. | 集中（注意力、精力等）；聚焦 | p.14
+focus on |  |  | 集中（注意力、精力等）于 | p.14
+build | /bɪld/ | v. | 创建；建造 | p.14
+spirit | /'spɪrɪt/ | n. | 精神；情绪 | p.14
+think about |  |  | 思考；考虑 | p.14
+relax | /rɪ'læks/ | v. | 放松；休息 | p.14
+advice | /əd'vaɪs/ | n. | 建议；意见 | p.15
+understand | /ˌʌndə'stænd/ | v. | 理解；领会 | p.15
+untidy | /ʌn'taɪdi/ | adj. | 不整洁的 | p.15
+Mary | /'meəri/ |  | 玛丽 | p.10
+Tony | /'təʊni/ |  | 托尼 | p.10
+Anne | /æn/ |  | 安妮 | p.11
+Eric | /'erɪk/ |  | 埃里克 | p.15
+
+=== Table 3: 59 rows ===
+单词/短语 | 音标 | 词性 | 中文释义 | 页码
+fit | /fɪt/ | adj. | 健康的；健壮的 | p.17
+ |  | v. | 适合 | 
+baseball | /'beɪsbɔːl/ | n. | 棒球（运动） | p.18
+glove | /ɡlʌv/ | n. | （手指分开的）手套 | p.18
+mat | /mæt/ | n. | 垫子 | p.18
+rope | /rəʊp/ | n. | 绳子；粗绳 | p.18
+jump rope |  |  | 跳绳用的绳子；跳绳（运动） | p.18
+racket | /'rækɪt/ | n. | （网球、羽毛球等的）球拍 | p.18
+hardly | /'hɑːdli/ | adv. | 几乎不；几乎没有 | p.18
+ever | /'evə(r)/ | adv. | 在任何时候；从来；曾经 | p.18
+hardly ever |  |  | 几乎从不 | p.18
+once | /wʌns/ | adv. | 一次；曾经 | p.18
+ |  | conj. | 一旦 | 
+twice | /twaɪs/ | adv. | 两次；两倍 | p.18
+mine | /maɪn/ | pron. | 我的（所有物） | p.19
+hers | /hɜːz; 3ːz/ | pron. | 她的（所有物） | p.19
+maybe | /'meɪbi/ | adv. | 也许；大概 | p.19
+well-used | /ˌwel'juːzd/ | adj. | 使用得多的 | p.19
+practice | /'præktɪs/ | n. | 练习；实践 | p.19
+perfect | /'pɜːfɪkt/ | adj. | 完美的；极好的 | p.19
+seldom | /'seldəm/ | adv. | 很少；不常 | p.19
+badminton | /'bædmɪntən/ | n. | 羽毛球运动 | p.19
+double | /'dʌbl/ | n. | 双打（doubles）；两倍 | p.19
+ |  | adj. | 成双的；两倍的 | 
+sometime | /'sʌmtaɪm/ | adv. | 在某个时候 | p.19
+volleyball | /'vɒlibɔːl/ | n. | 排球（运动） | p.20
+theirs | /ðeəz/ | pron. | 他们的，她们的，它们的（所有物） | p.20
+ours | /'aʊəz; ɑːz/ | pron. | 我们的（所有物） | p.20
+jog | /dʒɒɡ/ | v. | 慢跑 | p.20
+few | /fjuː/ | adj. | （表示否定的）很少的；几乎没有的 | p.20
+a few |  |  | 少数；几个 | p.20
+excuse | /ɪk'skjuːz/ | v. | 原谅；宽恕 | p.20
+excuse me |  |  | 劳驾；请原谅 | p.20
+over there |  |  | 在那边 | p.21
+just | /dʒʌst/ | adv. | 只是；正好 | p.21
+T-shirt | /'tiː ʃɜːt/ | n. | T恤衫 | p.21
+belong | /bɪ'lɒŋ/ | v. | 应在（某处） | p.21
+belong to |  |  | 属于（某人） | p.21
+working | /'wɜːkɪŋ/ | adj. | 工作的 | p.21
+working day |  |  | 工作日 | p.21
+full of |  |  | 有许多；充满 | p.21
+energy | /'enədʒi/ | n. | 精力；能量 | p.21
+group | /ɡruːp/ | n. | 组；群 | p.21
+skateboard | /'skeɪtbɔːd/ | n. | 滑板 | p.22
+encourage | /ɪn'kʌrɪdʒ/ | v. | 鼓励；激励 | p.22
+trick | /trɪk/ | n. | 技巧；戏法 | p.22
+succeed | /sək'siːd/ | v. | 成功；达到目标 | p.22
+skateboarding | /'skeɪtbɔːdɪŋ/ | n. | 滑板运动 | p.22
+goal | /ɡəʊl/ | n. | 目标；目的 | p.22
+sit-up | /'sɪtʌp/ | n. | 仰卧起坐 | p.22
+work out |  |  | 锻炼 | p.22
+app | /æp/ | n. | 应用程序 (= application /ˌæplɪ'keɪʃn/) | p.22
+progress | /'prəʊɡres/ | n. | 进步；进展 | p.22
+match | /mætʃ/ | n. | 比赛；竞赛 | p.22
+team | /tiːm/ | n. | 队；组 | p.22
+lose | /luːz/ | v. | 输掉；丢失 | p.22
+teenager | /'tiːneɪdʒə(r)/ | n. | 青少年 | p.23
+Steve | /stiːv/ |  | 史蒂夫 | p.22
+
+=== Table 4: 65 rows ===
+单词/短语 | 音标 | 词性 | 中文释义 | 页码
+watermelon | /'wɔːtəmelən/ | n. | 西瓜 | p.26
+cabbage | /'kæbɪdʒ/ | n. | 卷心菜 | p.26
+mutton | /'mʌtn/ | n. | 羊肉 | p.26
+cookie | /'kʊki/ | n. | 曲奇饼 | p.26
+onion | /'ʌnjən/ | n. | 洋葱；葱头 | p.26
+dumpling | /'dʌmplɪŋ/ | n. | 饺子 | p.26
+coffee | /'kɒfi/ | n. | 咖啡 | p.26
+bean | /biːn/ | n. | 豆 | p.26
+chip | /tʃɪp/ | n. | 炸薯条 | p.26
+fish and chips |  |  | 炸鱼薯条 | p.26
+salad | /'sæləd/ | n. | 沙拉；色拉 | p.26
+porridge | /'pɒrɪdʒ/ | n. | 粥；麦片粥 | p.26
+waiter | /'weɪtə(r)/ | n. | （男）服务员 | p.27
+What about ...? |  |  | ……怎么样？ | p.27
+taste | /teɪst/ | v. | 有……味道；尝 | p.27
+ |  | n. | 味道 | 
+anything | /'eniθɪŋ/ | pron. | 某事物；任何事物 | p.27
+dish | /dɪʃ/ | n. | 一道菜；盘子 | p.27
+choice | /tʃɔɪs/ | n. | 选择 | p.28
+meal | /miːl/ | n. | 一餐所吃的食物；一餐 | p.28
+pork | /pɔːk/ | n. | 猪肉 | p.28
+strawberry | /'strɔːbəri/ | n. | 草莓 | p.28
+menu | /'menjuː/ | n. | 菜单 | p.28
+customer | /'kʌstəmə(r)/ | n. | 顾客 | p.29
+serve | /sɜːv/ | v. | 提供；服务 | p.29
+waitress | /'weɪtrəs/ | n. | 女服务员 | p.29
+sir | /sɜː(r)/ | n. | 先生 | p.29
+bill | /bɪl/ | n. | 账单；钞票 | p.29
+go with |  |  | 搭配；相配 | p.29
+instead | /ɪn'sted/ | adv. | 反而；代替 | p.29
+pear | /peə(r)/ | n. | 梨 | p.29
+too much |  |  | 太多 | p.29
+sugar | /'ʃʊɡə(r)/ | n. | 糖 | p.29
+newsletter | /'njuːzletə(r)/ | n. | 内部通讯；简讯 | p.30
+improve | /ɪm'pruːv/ | v. | 改进；改善 | p.30
+habit | /'hæbɪt/ | n. | 习惯 | p.30
+fast food |  |  | 快餐 | p.30
+salt | /sɔːlt; sɒlt/ | n. | 盐 | p.30
+fat | /fæt/ | n. | 脂肪 | p.30
+ |  | adj. | 肥胖的 | 
+weight | /weɪt/ | n. | 体重；重量 | p.30
+hamburger | /'hæmbɜːɡə(r)/ | n. | 汉堡包 | p.30
+cause | /kɔːz/ | v. | 造成；导致 | p.30
+heart | /hɑːt/ | n. | 心脏；中心 | p.30
+balanced | /'bælənst/ | adj. | 均衡的；平衡的 | p.30
+too ... to |  |  | 太……以至于不能 | p.30
+sleepy | /'sliːpi/ | adj. | 困倦的；想睡的 | p.30
+after all |  |  | 毕竟；终归 | p.30
+away | /ə'weɪ/ | adv. | 离开；在别处 | p.30
+poor | /pɔː(r); pʊə(r)/ | adj. | 不好的；贫穷的；可怜的 | p.31
+result | /rɪ'zʌlt/ | n. | 后果；结果 | p.31
+article | /'ɑːtɪkl/ | n. | 文章；冠词 | p.31
+common | /'kɒmən/ | adj. | 共同的；普遍的 | p.31
+among | /ə'mʌŋ/ | prep. | 在……中；……之一 | p.31
+soft | /sɒft/ | adj. | 柔和的；柔软的 | p.31
+soft drink |  |  | 软饮料（不含酒精） | p.31
+enough | /ɪ'nʌf/ | adj. | 足够的；充足的 | p.31
+ |  | adv. | 足够地；充分地 | 
+ |  | pron. | 足够；充分 | 
+thirsty | /'θɜːsti/ | adj. | 渴的 | p.31
+Gongbao chicken |  |  | 宫保鸡丁 | p.27
+America | /ə'merɪkə/ |  | 美国；美洲 | p.27
+Dongpo pork |  |  | 东坡肉 | p.28
+Joy Clinic | /dʒɔɪ/ /'klɪnɪk/ |  | 快乐诊所 | p.30
+
+=== Table 5: 69 rows ===
+单词/短语 | 音标 | 词性 | 中文释义 | 页码
+right now |  |  | 现在；立刻 | p.34
+ride | /raɪd/ | v. | 骑 | p.34
+ |  | n. | 旅程 | 
+moment | /'məʊmənt/ | n. | 某个时刻；片刻；瞬间 | p.34
+at the moment |  |  | 现在；此刻 | p.34
+work on |  |  | 做；从事 | p.34
+dragon | /'dræɡən/ | n. | 龙 | p.35
+festival | /'festɪvl/ | n. | 节日 | p.35
+hold | /həʊld/ | v. | 拿着；抓住 | p.35
+hold on |  |  | 别挂断电话；等一等 | p.35
+voice | /vɔɪs/ | n. | 嗓音；声音 | p.35
+race | /reɪs/ | n. | 比赛；竞赛 | p.35
+darling | /'dɑːlɪŋ/ | n. | 亲爱的；宝贝 | p.35
+somebody | /'sʌmbədi/ | pron. | 某人；有人 | p.36
+could | /kʊd; kəd/ | modal v. | 能；可以 | p.36
+message | /'mesɪdʒ/ | n. | 消息；信息 | p.36
+take a message |  |  | 捎个口信 | p.36
+leave a message |  |  | 留个口信 | p.36
+call back |  |  | 回电话 | p.36
+kick | /kɪk/ | v. | 踢；踹 | p.37
+wow | /waʊ/ | interj. | 哇；呀 | p.37
+online | /ˌɒn'laɪn/ | adj. | 在线的 | p.37
+shuttlecock | /'ʃʌtlkɒk/ | n. | 羽毛球 | p.37
+sight | /saɪt/ | n. | 名胜；风景；视力 | p.37
+exam | /ɪɡ'zæm/ | n. | 考试 (= examination /ɪɡˌzæmɪ'neɪʃn/) | p.37
+hope | /həʊp/ | v. & n. | 希望 | p.37
+forward | /'fɔːwəd/ | adv. | 向前 | p.37
+look forward to |  |  | 盼望 | p.37
+skate | /skeɪt/ | v. | 滑冰 | p.37
+happen | /'hæpən/ | v. | 发生 | p.38
+zone | /zəʊn/ | n. | 地区；地带；区域 | p.38
+time zone |  |  | 时区 | p.38
+around the world |  |  | 世界各地 | p.38
+rush | /rʌʃ/ | v. & n. | 冲；奔 | p.38
+in a hurry |  |  | 匆忙 | p.38
+shine | /ʃaɪn/ | v. | 发光；照耀 | p.38
+ |  | n. | 光亮 | 
+brightly | /'braɪtli/ | adv. | 明亮地 | p.38
+colourful | /'kʌləfl/ | adj. | 色彩鲜艳的 | p.38
+slowly | /'sləʊli/ | adv. | 缓慢地 | p.38
+such | /sʌtʃ/ | adj. | 这样的；那样的 | p.38
+ |  | pron. | 这样（那样）的人或事物 | 
+such as |  |  | 例如 | p.38
+painting | /'peɪntɪŋ/ | n. | 绘画作品；绘画；油画 | p.38
+market | /'mɑːkɪt/ | n. | 市场 | p.38
+side | /saɪd/ | n. | 边；侧 | p.38
+side by side |  |  | 并排；并肩地 | p.38
+rush hour |  |  | （上下班时的）交通高峰期 | p.38
+subway | /'sʌbweɪ/ | n. | 地铁 | p.38
+bright | /braɪt/ | adj. | 鲜艳的；明亮的；聪明的 | p.38
+drop | /drɒp/ | v. | 运送；落下 | p.38
+ |  | n. | 滴；下降 | 
+drop off |  |  | （开车）把某人送到某处 | p.38
+passenger | /'pæsɪndʒə(r)/ | n. | 乘客 | p.38
+central | /'sentrəl/ | adj. | 中心的；中央的 | p.38
+explain | /ɪk'spleɪn/ | v. | 解释；说明 | p.39
+take part in |  |  | 参加 | p.39
+tour | /tʊə(r)/ | n. & v. | 旅行；旅游 | p.39
+sunshine | /'sʌnʃaɪn/ | n. | 阳光 | p.39
+drive | /draɪv/ | v. | 开车；驾驶 | p.39
+Adam | /'ædəm/ |  | 亚当 | p.34
+Dragon Boat Festival |  |  | 端午节 | p.35
+Beth | /beθ/ |  | 贝丝 | p.37
+Nairobi | /naɪ'rəʊbi/ |  | 内罗毕（肯尼亚首都） | p.38
+New York | /njuː 'jɔːk/ |  | 纽约 | p.38
+Kenya | /'kenjə/ |  | 肯尼亚 | p.38
+USA | /juː es 'eɪ/ |  | 美国 | p.38
+Central Park |  |  | 中央公园 | p.38
+
+=== Table 6: 64 rows ===
+单词/短语 | 音标 | 词性 | 中文释义 | 页码
+rain or shine |  |  | 不论是雨或是晴；不管发生什么事 | p.41
+affect | /ə'fekt/ | v. | 影响 | p.41
+dry | /draɪ/ | adj. | 干的；干旱的 | p.42
+lightning | /'laɪtnɪŋ/ | n. | 闪电 | p.42
+stormy | /'stɔːmi/ | adj. | 有暴风雨（或暴风雪）的 | p.42
+north | /nɔːθ/ | n. | 北部；北；北方 | p.42
+west | /west/ | n. | 西部；西；西方 | p.42
+south | /saʊθ/ | n. | 南部；南；南方 | p.42
+east | /iːst/ | n. | 东部；东；东方 | p.42
+stay in |  |  | 待在家里；没有外出 | p.42
+lucky | /'lʌki/ | adj. | 运气好的；带来好运的 | p.43
+lucky you |  |  | 你真幸运 | p.43
+sunbathe | /'sʌnbeɪð/ | v. | 沐日光浴；晒太阳 | p.43
+some day |  |  | 将来；有朝一日 | p.43
+temperature | /'temprətʃə(r)/ | n. | 温度 | p.44
+snowman | /'snəʊmæn/ | n. | 雪人 (pl. snowmen /'snəʊmen/) | p.44
+heavily | /'hevɪli/ | adv. | 大量地；沉重地 | p.44
+snowy | /'snəʊi/ | adj. | 下雪的；雪白的 | p.45
+beach volleyball |  |  | 沙滩排球 | p.45
+high | /haɪ/ | adv. & adj. | 高 | p.45
+freezing | /'friːzɪŋ/ | adj. | 极冷的；冰冻的 | p.45
+tourist | /'tʊərɪst/ | n. | 旅行者；观光客 | p.45
+mount | /maʊnt/ | n. | （在现代英语里仅用于地名）山；山峰 | p.46
+cloud | /klaʊd/ | n. | 云；云彩 | p.46
+feel like |  |  | 感觉像 | p.46
+magical | /'mædʒɪkl/ | adj. | 魔法的；神奇的 | p.46
+rock | /rɒk/ | n. | 岩石 | p.46
+rest | /rest/ | n. | 休息；剩余部分 | p.46
+area | /'eəriə/ | n. | 场地；地区 | p.46
+rest area |  |  | 休息区 | p.46
+make progress |  |  | 取得进展 | p.46
+although | /ɔːl'ðəʊ/ | conj. | 虽然；尽管 | p.46
+still | /stɪl/ | adv. | 还；仍然 | p.46
+in high spirits |  |  | 情绪高涨；兴高采烈 | p.46
+experience | /ɪk'spɪəriəns/ | n. | 经历；经验 | p.46
+ |  | v. | 经历 | 
+through | /θruː/ | prep. | 穿过；凭借 | p.46
+glad | /ɡlæd/ | adj. | 高兴的 | p.46
+peak | /piːk/ | n. | 山顶；顶点 | p.46
+grey | /ɡreɪ/ | adj. | 灰色的 (AmE gray /ɡreɪ/) | p.46
+because of |  |  | 因为 | p.46
+fog | /fɒɡ/ | n. | 雾 | p.46
+ground | /ɡraʊnd/ | n. | 地面 | p.46
+wet | /wet/ | adj. | 湿的 | p.46
+tiring | /'taɪərɪŋ/ | adj. | 令人疲倦的；累人的 | p.46
+seem | /siːm/ | v. | 似乎；好像 | p.46
+sunlight | /'sʌnlaɪt/ | n. | 阳光；日光 | p.46
+at the top |  |  | 在顶部；在顶端 | p.46
+description | /dɪ'skrɪpʃn/ | n. | 描述；说明 | p.47
+mountain | /'maʊntən/ | n. | 山；高山 | p.47
+at the start |  |  | 开始；起初 | p.47
+end | /end/ | n. | 末尾；结束 | p.47
+at the end |  |  | 最后；在末尾 | p.47
+storm | /stɔːm/ | n. | 暴风雨；暴风雪 | p.47
+pour | /pɔː(r)/ | v. | 倾倒；倒出 | p.47
+wind | /wɪnd/ | n. | 风 | p.47
+shout | /ʃaʊt/ | v. & n. | 喊叫；呼唤 | p.47
+run after |  |  | 追逐 | p.47
+Anna | /'ænə/ |  | 安娜 | p.43
+John | /dʒɒn/ |  | 约翰 | p.43
+Stockholm | /'stɒkhəʊm/ |  | 斯德哥尔摩（瑞典首都） | p.43
+Mount Huangshan |  |  | 黄山 | p.46
+Bright Peak |  |  | 光明顶 | p.46
+
+=== Table 7: 100 rows ===
+单词/短语 | 音标 | 词性 | 中文释义 | 页码
+meet up |  |  | 碰头；相聚 | p.50
+museum | /mjuː'ziːəm/ | n. | 博物馆 | p.50
+exhibition | /ˌeksɪ'bɪʃn/ | n. | 展览 | p.50
+direction | /dɪ'rekʃn; daɪ'rekʃn/ | n. | 方向 | p.50
+trip | /trɪp/ | n. | 旅行 | p.51
+wastewater | /'weɪstwɔːtə(r)/ | n. | 废水 | p.51
+plant | /plɑːnt/ | n. | 工厂 | p.51
+into | /'ɪntuː; 'ɪntə/ | prep. | 到……里面；进入 | p.51
+screen | /skriːn/ | n. | 滤网；隔板；屏障 | p.51
+remove | /rɪ'muːv/ | v. | 移开；拿走 | p.51
+piece | /piːs/ | n. | 片；块 | p.51
+waste | /weɪst/ | n. | 废弃物 | p.51
+ |  | v. | 浪费 | 
+machine | /mə'ʃiːn/ | n. | 机器 | p.51
+germ | /dʒɜːm/ | n. | 微生物；细菌 | p.51
+step | /step/ | n. | 步骤；脚步 | p.51
+used to |  |  | 过去常常（做） | p.51
+realize | /'rɪəlaɪz/ | v. | 认识到；实现 (= realise) | p.51
+inside | /ˌɪn'saɪd/ | prep. | 在……里面 | p.52
+ |  | adv. | 在里面 | 
+go on a trip |  |  | 去旅行 | p.52
+process | /'prəʊses/ | n. | 过程 | p.52
+theatre | /'θɪətə(r)/ | n. | 戏院；剧场；电影院 | p.52
+factory | /'fæktri; 'fæktəri/ | n. | 工厂 | p.52
+terrible | /'terəbl/ | adj. | 糟糕的 | p.53
+actor | /'æktə(r)/ | n. | 演员 | p.53
+gun | /ɡʌn/ | n. | 枪 | p.53
+try on |  |  | 试穿 | p.53
+along | /ə'lɒŋ/ | prep. | 沿着；顺着 | p.53
+road | /rəʊd/ | n. | 道路 | p.53
+create | /kri'eɪt/ | v. | 创造 | p.53
+record | /rɪ'kɔːd/ | v. | 记录 | p.54
+ |  | n. | 记录 /'rekɔːd/ | 
+thought | /θɔːt/ | n. | 想法 | p.54
+skill | /skɪl/ | n. | 技能 | p.54
+write down |  |  | 写下；记下 | p.54
+explore | /ɪk'splɔː(r)/ | v. | 探索 | p.54
+tent | /tent/ | n. | 帐篷 | p.54
+cucumber | /'kjuːkʌmbə(r)/ | n. | 黄瓜 | p.54
+from ... to ... |  |  | 从……到…… | p.54
+straight | /streɪt/ | adv. | 直接；立即；笔直地 | p.54
+ |  | adj. | 直的 | 
+fill | /fɪl/ | v. | 装满；盛满 | p.54
+basket | /'bɑːskɪt/ | n. | 篮子；筐 | p.54
+teach | /tiːtʃ/ | v. | 教 (taught /tɔːt/) | p.54
+branch | /brɑːntʃ/ | n. | 分支；树枝 | p.54
+leaf | /liːf/ | n. | 叶；叶子 (pl. leaves /liːvz/) | p.54
+finally | /'faɪnəli/ | adv. | 终于 | p.54
+think of |  |  | 考虑；想起 | p.54
+grain | /ɡreɪn/ | n. | 谷物；谷粒 | p.54
+fresh | /freʃ/ | adj. | 新鲜的 | p.54
+certainly | /'sɜːtnli/ | adv. | 肯定；当然 | p.54
+diary | /'daɪəri/ | n. | 日记；日记本 | p.55
+entry | /'entri/ | n. | （日记的）一则；入口 | p.55
+agree | /ə'ɡriː/ | v. | 赞成；同意 | p.55
+agree with |  |  | 赞成；同意 | p.55
+make money |  |  | 赚钱 | p.60
+true | /truː/ | adj. | 符合事实的；真正的 | p.60
+hate | /heɪt/ | v. | 不喜欢；厌恶；讨厌 | p.60
+get out |  |  | 逃脱；离开 | p.61
+king | /kɪŋ/ | n. | 君主；国王 | p.61
+artist | /'ɑːtɪst/ | n. | 美术家；艺术家 | p.61
+quickly | /'kwɪkli/ | adv. | 快速地；很快 | p.61
+smile | /smaɪl/ | v. | 微笑 | p.61
+ |  | n. | 微笑；笑容 | 
+all over |  |  | 到处；遍及 | p.61
+ugly | /'ʌɡli/ | adj. | 丑陋的；难看的 | p.62
+duckling | /'dʌklɪŋ/ | n. | 小鸭子 | p.62
+real | /rɪəl/ | adj. | 真的；真正的 | p.62
+laugh at |  |  | 嘲笑 | p.62
+go away |  |  | 走开 | p.62
+search | /sɜːtʃ/ | v. | 寻找；搜寻 | p.62
+search for |  |  | 寻找 | p.62
+hen | /hen/ | n. | 母鸡 | p.62
+hopefully | /'həʊpfəli/ | adv. | 有希望地 | p.62
+purr | /pɜː(r)/ | v. | （猫）发出呼噜声 | p.62
+lay | /leɪ/ | v. | 下（蛋）；放置；搁 (laid /leɪd/) | p.62
+swan | /swɒn/ | n. | 天鹅 | p.62
+feather | /'feðə(r)/ | n. | 羽毛 | p.62
+to sb's surprise |  |  | 出乎某人的意料 | p.62
+size | /saɪz/ | n. | 大小；尺寸 | p.63
+only if |  |  | 只有 | p.63
+fisherman | /'fɪʃəmən/ | n. | 渔夫 (pl. fishermen /'fɪʃəmən/) | p.63
+fishing | /'fɪʃɪŋ/ | n. | 钓鱼；捕鱼 | p.63
+come out |  |  | 出现；盛开 | p.63
+genie | /'dʒiːni/ | n. | 妖怪；鬼 | p.63
+die | /daɪ/ | v. | 死亡；消失 | p.63
+make a promise |  |  | 许下诺言 | p.63
+someone | /'sʌmwʌn/ | pron. | 某人；有人 | p.63
+set | /set/ | v. | 使处于某种状况；使开始 | p.63
+set ... free |  |  | 释放 | p.63
+rich | /rɪtʃ/ | adj. | 富有的；富含……的 | p.63
+powerful | /'paʊəfl/ | adj. | 强大的；有影响力的 | p.63
+anyone | /'eniwʌn/ | pron. | 任何人；某个人 | p.63
+instead of |  |  | 而不是；代替 | p.63
+succeed in doing sth |  |  | 成功做成某事 | p.63
+himself | /hɪm'self/ | pron. | 他自己；他本人 | p.63
+in the end |  |  | 最后；终究 | p.63
+Hans Christian Andersen | /hænz/ /'krɪstʃən/ /'ændəsən/ |  | 汉斯·克里斯蒂安·安徒生 | p.59
+
+Total tables: 7

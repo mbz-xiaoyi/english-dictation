@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, viewport-fit=cover">
+  <meta name="theme-color" content="#4a90d9">
+  <title>英语听写练习</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- 顶部导航 -->
+    <header class="app-header">
+      <h1 class="app-title">📝 英语听写练习 <span style="font-size:10px;color:var(--success);">v2.0.1</span></h1>
+      <div class="header-actions">
+        <button class="icon-btn" id="btnHeaderWrong" aria-label="错词本" style="position:relative;">📋<span class="badge" id="headerBadge" style="display:none;"></span></button>
+        <button class="icon-btn" id="btnSettings" aria-label="设置">⚙️</button>
+      </div>
+    </header>
+
+    <!-- 年级选择 -->
+    <div class="grade-bar" id="gradeBar">加载中...</div>
+
+    <!-- 单元选择 -->
+    <div class="unit-bar" id="unitBar">加载中...</div>
+
+    <!-- 模式标签 -->
+    <div class="main-content" id="mainContent">
+
+      <nav class="mode-tabs" id="modeTabs" aria-label="练习模式">
+        <button class="mode-tab active" data-mode="dictation" aria-label="听写模式">🎧 听写</button>
+        <button class="mode-tab" data-mode="sentence" aria-label="句子听写">📃 句子听写</button>
+        <button class="mode-tab" data-mode="cloze" aria-label="挖空填空">✍️ 挖空填空</button>
+        <button class="mode-tab" data-mode="quick" aria-label="速记模式">⚡ 速记</button>
+        <button class="mode-tab" data-mode="speak" aria-label="跟读评测">🎤 跟读</button>
+        <button class="mode-tab" data-mode="wrong" aria-label="错词本">📋 错词本</button>
+        <button class="mode-tab" data-mode="hearChoose" aria-label="听音选词">👂 听音选词</button>
+      </nav>
+
+      <!-- ====== 听写模式 ====== -->
+      <div id="dictationView" class="dictation-area fade-in">
+        <!-- 进度 -->
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" id="dictProgressBar" style="width:0%"></div></div>
+        <div class="progress-text" id="dictProgressText">0 / 0</div>
+
+        <!-- 播放按钮 -->
+        <button class="play-btn" id="btnPlay" aria-label="播放发音">▶</button>
+        <div class="play-count" id="playCount">点击播放发音</div>
+
+        <!-- 答案区域（盲听模式 - 默认隐藏） -->
+        <div class="card" id="answerCard" style="display:none;">
+          <div class="word-info">
+            <span class="word-display" id="answerWord"></span>
+            <span class="phonetic-display" id="answerPhonetic"></span>
+          </div>
+          <div class="syllable-display" id="answerSyllable"></div>
+          <div class="etymology-display" id="answerEtymology"></div>
+          <div class="meaning-display" id="answerMeaning"></div>
+          <div class="example-display" id="answerExample"></div>
+        </div>
+
+        <!-- 手写画布 -->
+        <div class="card">
+          <div class="card-title">✍️ 手写区（写出你听到的单词）</div>
+          <div class="canvas-wrapper" id="canvasWrapper" style="height:180px;">
+            <div class="canvas-lines"></div>
+            <canvas id="handCanvas"></canvas>
+          </div>
+          <div class="canvas-tools">
+            <button class="tool-btn" id="btnClear">🗑 清除</button>
+            <button class="tool-btn" id="btnUndo">↩ 撤销</button>
+            <select class="tool-btn" id="penColor" style="padding:6px 12px;">
+              <option value="#1c1c1e">黑色</option>
+              <option value="#4a90d9">蓝色</option>
+              <option value="#ff3b30">红色</option>
+            </select>
+            <input type="range" id="penSize" min="1" max="8" value="3" style="width:80px;accent-color:var(--primary);">
+          </div>
+        </div>
+
+        <!-- 文本输入（辅助） -->
+        <div class="text-input-row">
+          <input type="text" id="textInput" placeholder="也可在此输入你听到的单词..." autocomplete="off" autocapitalize="off" spellcheck="false" readonly style="flex:1;">
+          <button class="tool-btn" id="btnToggleKeyboard" type="button" title="切换键盘输入" style="margin-left:8px;white-space:nowrap;">⌨️ 键盘</button>
+        </div>
+
+        <!-- 操作按钮 -->
+        <div class="btn-group">
+          <button class="btn btn-outline" id="btnReveal" style="display:none;">👁 显示答案</button>
+          <button class="btn btn-outline" id="btnReplay">🔄 再听一遍</button>
+          <button class="btn btn-success" id="btnCorrect" style="display:none;">✅ 正确</button>
+          <button class="btn btn-danger" id="btnWrong" style="display:none;">❌ 错误</button>
+          <button class="btn btn-primary" id="btnNext" style="display:none;">➡ 下一个</button>
+        </div>
+      </div>
+
+      <!-- ====== 句子听写模式 ====== -->
+      <div id="sentenceView" class="dictation-area fade-in hidden">
+        <div class="card">
+          <div class="card-title">📃 句子听写 — 播放整句后手写或输入</div>
+          <button class="play-btn" id="btnSentencePlay">▶</button>
+          <div class="play-count" id="sentencePlayCount">点击播放句子</div>
+          <div class="text-input-row" style="margin-top:12px;">
+            <input type="text" id="sentenceInput" placeholder="输入你听到的句子..." autocomplete="off">
+          </div>
+          <div class="btn-group" style="margin-top:12px;">
+            <button class="btn btn-outline" id="btnSentenceReveal">👁 显示原句</button>
+            <button class="btn btn-primary" id="btnSentenceNext">➡ 下一句</button>
+          </div>
+          <div class="card" id="sentenceAnswer" style="display:none;margin-top:12px;">
+            <div class="word-display" id="sentenceAnswerText" style="font-size:20px;"></div>
+            <div class="meaning-display" id="sentenceAnswerMeaning" style="margin-top:4px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== 挖空填空模式 ====== -->
+      <div id="clozeView" class="dictation-area fade-in hidden">
+        <div class="card">
+          <div class="card-title">✍️ 挖空填空 — 听发音后补全单词</div>
+          <button class="play-btn" id="btnClozePlay">▶</button>
+          <div class="play-count" id="clozePlayCount">点击播放发音</div>
+          <div style="text-align:center;font-size:24px;font-weight:700;letter-spacing:0.05em;margin:16px 0;" id="clozeDisplay"></div>
+          <div class="text-input-row">
+            <input type="text" id="clozeInput" placeholder="填入缺失的字母..." autocomplete="off" autocapitalize="off" spellcheck="false">
+          </div>
+          <div class="btn-group" style="margin-top:12px;">
+            <button class="btn btn-outline" id="btnClozeReveal">👁 显示答案</button>
+            <button class="btn btn-primary" id="btnClozeNext">➡ 下一题</button>
+          </div>
+          <div class="meaning-display" id="clozeMeaning" style="text-align:center;margin-top:8px;"></div>
+        </div>
+      </div>
+
+      <!-- ====== 速记模式 ====== -->
+      <div id="quickView" class="dictation-area fade-in hidden">
+        <div class="card">
+          <div class="card-title">⚡ 听音速记 — 连续播放5个单词后按顺序写出</div>
+          <div class="quick-listen-progress" id="quickDots"></div>
+          <button class="play-btn" id="btnQuickStart">▶</button>
+          <div class="play-count" id="quickStatus">点击开始，连续播放5个单词</div>
+          <div id="quickInputs" style="margin-top:12px;"></div>
+          <div class="btn-group" style="margin-top:12px;">
+            <button class="btn btn-outline" id="btnQuickReveal" style="display:none;">👁 显示全部答案</button>
+            <button class="btn btn-primary" id="btnQuickRetry">🔄 重新开始</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== 跟读模式 ====== -->
+      <div id="speakView" class="dictation-area fade-in hidden">
+        <div class="card">
+          <div class="card-title">🎤 跟读评测 — 听发音后跟读，系统评分</div>
+          <button class="play-btn" id="btnSpeakPlay">▶</button>
+          <div class="play-count" id="speakPlayCount">点击播放发音</div>
+          <div class="word-display" id="speakTarget" style="text-align:center;margin:12px 0;font-size:28px;"></div>
+          <button class="btn btn-primary" id="btnStartRecord" style="display:block;margin:0 auto;">🎤 开始跟读</button>
+          <div class="speech-result hidden" id="speechResult">
+            <div class="speech-score" id="speechScore">—</div>
+            <div class="speech-transcript" id="speechTranscript"></div>
+          </div>
+          <button class="btn btn-primary" id="btnSpeakNext" style="display:none;margin:12px auto 0;">➡ 下一个</button>
+        </div>
+      </div>
+
+      <!-- ====== 听音选词模式 ====== -->
+      <div id="hearChooseView" class="dictation-area fade-in hidden">
+        <div class="card">
+          <div class="card-title">👂 听音选词 — 听发音后选择正确的单词</div>
+          <button class="play-btn" id="btnHearChoosePlay">▶</button>
+          <div class="play-count" id="hearChooseCount">点击播放发音</div>
+          <div class="options-grid" id="hearChooseOptions" style="margin-top:16px;"></div>
+          <div class="btn-group" style="margin-top:12px;">
+            <button class="btn btn-primary" id="btnHearChooseNext" style="display:none;">➡ 下一题</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== 错词本 ====== -->
+      <div id="wrongView" class="fade-in hidden">
+        <div class="card">
+          <div class="card-title">📋 错词本 <span style="font-weight:400;font-size:13px;color:var(--text-light);" id="wrongCountLabel"></span></div>
+          <div class="stats-row" style="margin-bottom:12px;">
+            <div class="stat-card"><div class="stat-value" id="statTotal">0</div><div class="stat-label">累计练习</div></div>
+            <div class="stat-card"><div class="stat-value" id="statCorrect">0</div><div class="stat-label">正确</div></div>
+            <div class="stat-card"><div class="stat-value" id="statAccuracy">0%</div><div class="stat-label">正确率</div></div>
+          </div>
+          <div class="btn-group" style="margin-bottom:12px;">
+            <button class="btn btn-outline btn-sm" id="btnReviewWrong">🔄 复习错词</button>
+            <button class="btn btn-ghost btn-sm" id="btnClearWrong">清空错词本</button>
+            <button class="btn btn-ghost btn-sm" id="btnExportWrong">📤 导出</button>
+          </div>
+          <div id="wrongWordList"></div>
+        </div>
+      </div>
+
+      <!-- ====== 设置面板 ====== -->
+      <div id="settingsView" class="fade-in hidden">
+        <div class="card">
+          <div class="card-title">⚙️ 设置</div>
+          <div class="setting-row">
+            <div>
+              <div class="setting-label">播放语速</div>
+              <div class="setting-desc">正常语速为 1.0，建议 0.8~0.9</div>
+            </div>
+            <div class="slider-wrap">
+              <input type="range" id="settingSpeed" min="0.5" max="1.5" step="0.05" value="0.85">
+              <span class="slider-value" id="speedValue">0.85x</span>
+            </div>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div class="setting-label">发音偏好</div>
+              <div class="setting-desc">选择英语口音</div>
+            </div>
+            <select class="tool-btn" id="settingAccent" style="padding:8px 14px;">
+              <option value="en-US">美式 🇺🇸</option>
+              <option value="en-GB">英式 🇬🇧</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="toggleBlind" style="flex:1;">
+              <div class="setting-label">盲听模式（推荐开启）</div>
+              <div class="setting-desc">播放后才显示答案，锻炼真实听力</div>
+            </label>
+            <input type="checkbox" role="switch" class="toggle-switch" id="toggleBlind" checked>
+          </div>
+          <div class="setting-row">
+            <label for="toggleGrid" style="flex:1;">
+              <div class="setting-label">手写区显示四线格</div>
+              <div class="setting-desc">帮助规范字母书写</div>
+            </label>
+            <input type="checkbox" role="switch" class="toggle-switch" id="toggleGrid" checked>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div class="setting-label">每次练习单词数</div>
+            </div>
+            <select class="tool-btn" id="settingCount" style="padding:8px 14px;">
+              <option value="5">5 个</option>
+              <option value="10" selected>10 个</option>
+              <option value="15">15 个</option>
+              <option value="20">20 个</option>
+              <option value="0">全部</option>
+            </select>
+          </div>
+          <button class="btn btn-outline" id="btnBackFromSettings" style="margin-top:16px;">← 返回</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="js/words.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(function(err) {
+        console.log('SW registration failed:', err);
+      });
+    }
+  </script>
+</body>
+</html>
